@@ -3,8 +3,22 @@
   "name": "io.github.ShehramBanker/tools-stacks",
   "title": "Tools Stacks",
   "description": "Free e-commerce profit & fee calculators for Amazon, eBay, Etsy, Shopify, TikTok, and Daraz.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "websiteUrl": "https://toolsstacks.com",
+  "repository": {
+    "url": "https://github.com/ShehramBanker/tools-stacks",
+    "source": "github"
+  },
+  "icons": [
+    {
+      "src": "https://toolsstacks.com/apple-touch-icon.png",
+      "mimeType": "image/png"
+    },
+    {
+      "src": "https://toolsstacks.com/favicon.svg",
+      "mimeType": "image/svg+xml"
+    }
+  ],
   "remotes": [
     {
       "type": "streamable-http",
